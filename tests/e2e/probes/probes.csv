@@ -1,0 +1,39 @@
+user,platform,creator name,handle/channel id,URL,category,lane,confirmed
+probe1,youtube,PewDiePie,@pewdiepie,,Gaming,,yes
+probe1,youtube,Markiplier,@markiplier,,Gaming,,yes
+probe1,youtube,Dream,@dream,,Gaming/Minecraft,,yes
+probe1,youtube,GameSpot Trailers,@gamespot,,Gaming/News,,yes
+probe1,youtube,IGN,@ign,,Gaming/News,,yes
+probe1,youtube,Jacksepticeye,@jacksepticeye,,Gaming,,yes
+probe1,youtube,TheRadBrad,@theradbrad,,Gaming,,yes
+probe1,youtube,Ludwig,@ludwig,,Gaming/Streaming,,yes
+probe2,youtube,T-Series Bhakti Sagar,@tseriesbhaktisagar,,Bhajan/Devotional,,yes
+probe2,youtube,Shemaroo Bhakti,@shemaroobhakti,,Bhajan/Devotional,,yes
+probe2,youtube,Anup Jalota,@anupjalota,,Bhajan,,yes
+probe2,youtube,Sadhguru,@sadhguru,,Spirituality,Mindset,yes
+probe2,youtube,Art of Living,@artofliving,,Spirituality/Meditation,,yes
+probe3,youtube,Joe Rogan Clips,@joeroganclips,,Podcast/Conspiracy,,yes
+probe3,youtube,Lex Fridman,@lexfridman,,Podcast/Science,Mindset,yes
+probe3,youtube,PowerfulJRE,@powerfuljre,,Podcast,,yes
+probe3,youtube,Flagrant,@flagrantpodcast,,Podcast/Comedy,,yes
+probe3,youtube,Corridor Crew,@corridorcrew,,VFX/Movies,Screen,yes
+probe3,youtube,Beyond Belief,@beyondbelief,,Conspiracy,,yes
+probe4,youtube,Dhruv Rathee,@dhruvrathee,,Politics/Explainers,,yes
+probe4,youtube,BBC News,@bbcnews,,Politics/News,,yes
+probe4,youtube,Vox,@vox,,Politics/Explainers,,yes
+probe4,youtube,CNN,@cnn,,Politics/News,,yes
+probe4,youtube,Aaj Tak,@aajtak,,Politics/News,,yes
+probe4,youtube,Kurzgesagt,@kurzgesagt,,Science,,yes
+probe4,youtube,Veritasium,@veritasium,,Science,,yes
+probe5,youtube,Gotham Chess,@gothamchess,,Chess,,yes
+probe5,youtube,Formula 1,@formula1,,Formula 1/Racing,Game day,yes
+probe5,youtube,Joshua Weissman,@joshuaweissman,,Cooking,,yes
+probe5,youtube,Binging with Babish,@babishculinaryuniverse,,Cooking,,yes
+probe5,youtube,Marques Brownlee,@mkbhd,,Tech,Build,yes
+probe5,youtube,Fireship,@fireship,,Programming,Build,yes
+probe6,youtube,Movieclips,@movieclips,,Movies,Screen,yes
+probe6,youtube,Film Theory,@filmtheory,,Movies/Analysis,Screen,yes
+probe6,youtube,Screen Junkies,@screenjunkies,,Movies,Screen,yes
+probe6,youtube,Eminem,@eminem,,Rap,Bars,yes
+probe6,youtube,Kendrick Lamar,@kendricklamar,,Rap,Bars,yes
+probe6,youtube,Netflix,@netflix,,TV,Screen,yes

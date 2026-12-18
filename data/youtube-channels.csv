@@ -1,0 +1,71 @@
+set,category,name_as_written,channel,handle,url,what_it_covers,confidence,note
+1,Comedy,Kaustubh,Kaustubh Agarwal,@ComicKaustubhAgarwal,https://www.youtube.com/@ComicKaustubhAgarwal,Stand-up comedian; specials and 'Loose Emotions' crowd-work episodes,High,
+1,Comedy,Rajat Sood,Rajat Sood,@RajatSood,https://www.youtube.com/@RajatSood,Stand-up comedy mixed with poetry,High,
+1,Comedy,Sharon Verma (written 'Shaaonverma'),Sharon Verma,@sharonvermacomedy,https://www.youtube.com/@sharonvermacomedy,"Stand-up comedian from Bihar, seen on India's Got Latent",Medium,Handwriting best fits Sharon Verma; alternative reading was Shagun Verma
+1,Rap/Music,Harry Mack,Harry Mack,@HarryMack,https://www.youtube.com/@HarryMack,"Freestyle rapper; Omegle Bars, Guerrilla Bars",High,Clips channel: @HarryMackClips
+1,Rap/Music,SEZONTHEBEAT,SEZ ON THE BEAT / THE MVMNT,@SEZONTHEBEAT,https://www.youtube.com/@SEZONTHEBEAT,Indian hip-hop producer; beats and The MVMNT label releases,High,
+1,Rap/Music,Tsumyoki,Tsumyoki,@tsumyoki,https://www.youtube.com/channel/UCu8I7y13Ht_s9jSM78zf8bQ,Indian hip-hop / R&B artist (INH); music videos,High,
+1,Rap/Music,Emiway,Emiway Bantai,@EmiwayBantai,https://www.youtube.com/@EmiwayBantai,Mumbai rapper; official music videos,High,Vlog channel: @day2daywithemiwaybantai
+1,Rap/Music,Yashraj,Yashraj,@yashrajnt,https://www.youtube.com/@yashrajnt,"Mumbai rapper (Dhundhala, Gabbar, TOAST)",Medium,"Not Yashraj Mukhate (music meme composer, @YashrajMukhateOfficial)"
+1,Rap/Music,Token (written 'Toker'),Token,@tokenhiphop,https://www.youtube.com/@tokenhiphop,US rapper from Boston area; official music videos and freestyles,High,Arpan confirmed it is Token the rapper
+1,Rap/Music,Stoic,Stoic (Matthew Moleta),,https://www.youtube.com/channel/UC49FA2kmxoGrZcTmVbC99WQ,"Brooklyn producer of Doechii's BULLFROG; 1,000+ beats on YouTube",Medium,"Channel link from Ableton's interview with him. Alternatives: @STOICmuzik (producer), @StoicBliss (Bangla rapper)"
+1,Rap/Music,ARVM BEATS (written 'AR'M BEATS'),ARVM Beats,,https://www.youtube.com/channel/UC3iWC5IdKXhs362WMlpp3lA,"Hip-hop type beats (J. Cole, Kendrick, JID style)",Medium,Best guess from the handwriting
+1,Rap/Music,JTrix,J Trix,@JTrix,https://www.youtube.com/@JTrix,Indian rapper (e.g. 'Nayak' with Subspace),Medium,Best guess from the handwriting
+1,Rap/Music,decapmusic,DECAP,@decapmusic,https://www.youtube.com/@decapmusic,"Producer (DaBaby, Eminem); beat-making videos, Drums That Knock",High,
+1,Tech,CS50 (starred),CS50 (Harvard),@cs50,https://www.youtube.com/channel/UCcabW7890RKJzL968QWEykA,"Harvard's intro CS courses: CS50x, CS50 AI, Python, Web",High,Starred on the page
+1,Tech,Maddy Zhang,Maddy Zhang,@maddyzhang,https://www.youtube.com/@maddyzhang,"Ex-Google engineer; tech careers, AI engineering, big tech life",High,
+1,Tech,freeCodeCamp,freeCodeCamp.org,@freecodecamp,https://www.youtube.com/@freecodecamp,Free full-length programming courses,High,
+1,Tech,Chai aur Code,Chai aur Code (Hitesh Choudhary),@chaiaurcode,https://www.youtube.com/@chaiaurcode,"Hindi web dev, GenAI and system design tutorials",High,
+1,Tech,Love Babbar,Love Babbar,,https://www.youtube.com/channel/UCQHLxxBFrbfdrk1jF0moTpw,"DSA, placements and career advice",High,Course channel: CodeHelp by Babbar (@codehelp)
+1,Tech,Piyush Garg dev,Piyush Garg,@piyushgargdev,https://www.youtube.com/@piyushgargdev,"Full-stack, Node.js, Next.js and system design",High,
+1,Tech,Kunal Kushwaha,Kunal Kushwaha,@kunalkushwaha,https://www.youtube.com/c/KunalKushwaha,"DevOps, cloud native, open source, Java DSA",High,
+1,Tech,Savinder Puri (written 'Savindarpuri'),Savinder Puri,@savinderpuri,https://www.youtube.com/@savinderpuri,"DevOps / SRE careers, remote jobs, AI and IT industry",High,
+1,Tech,Harkirat Singh,Harkirat Singh,@harkirat1,https://www.youtube.com/@harkirat1,"Full-stack, Web3, DevOps; founder of 100xDevs",High,Course channel: @100xDevsYT
+1,Tech,Saban Talks,Saban Talks,@SabanTalks,https://www.youtube.com/@SabanTalks,"Software engineer on AI, engineering and startups; long-form tutorials",High,Confirmed via his own links page
+1,Tech,Codedex,Codédex,@codedex,https://www.youtube.com/@codedex,"Codédex (codedex.io), learn-to-code platform; Python, JS, project tutorials",High,
+1,Tech,Code with Harry,CodeWithHarry,@CodeWithHarry,https://www.youtube.com/@CodeWithHarry,"Hindi programming courses: Python, web dev, Java",High,
+1,Podcast,Raj Shamani,Raj Shamani (Figuring Out),@rajshamani,https://www.youtube.com/@rajshamani,"Figuring Out podcast: business, money, guests",High,
+1,Podcast,Prakhar Gupta,Prakhar Gupta (Prakhar ke Pravachan),@PrakharkePravachan,https://www.youtube.com/c/PrakharkePravachan,"Long-form Hindi podcast on philosophy, psychology, society",High,
+1,Podcast,Unfiltered by Samdish,Unfiltered by Samdish,@UNFILTEREDbySamdish,https://www.youtube.com/@UNFILTEREDbySamdish,"Interviews with actors, creators and founders",High,
+1,Podcast,Chris Willix,Chris Williamson (Modern Wisdom),@ChrisWillx,https://www.youtube.com/@ChrisWillx,"Modern Wisdom podcast: psychology, self-improvement, culture",High,Clips: @chriswillixshorts
+1,Podcast,Silicon Valley Girl,Silicon Valley Girl (Marina Mogilko),@siliconvalleygirl,https://www.youtube.com/channel/UCiq1FIgtEK7LRAOB1JXTPig,"Tech, AI, careers and money; founder interviews",High,
+1,Interview/Comm,Unreadable (looks crossed out),Not found,,,One short scribbled entry under this heading,Check with Arpan,"Ask Arpan what it says, or whether it was crossed out"
+1,Actors/Movies,Tried&Refused Productions,Tried&Refused Productions,@TriedRefusedProductions,https://www.youtube.com/c/TriedRefusedProductions,Anmol Jamwal; Bollywood/OTT film reviews and roasts,High,
+1,Psychology/Spirit,Sadhguru,Sadhguru,@sadhguru,https://www.youtube.com/@sadhguru,"Spiritual talks, meditation, Q&A",High,
+1,Fitness,BeerBiceps,BeerBiceps (Ranveer Allahbadia),@beerbiceps,https://www.youtube.com/@beerbiceps,"The Ranveer Show podcast, fitness and self-improvement",High,"Hindi channel: @ranveerallahbadia. A second, crossed-out entry was skipped"
+1,General,IShowSpeed,IShowSpeed,@IShowSpeed,https://www.youtube.com/@IShowSpeed,"Streamer; IRL streams, football, world tours",High,
+1,General,Rohan Cariappa,Rohan Cariappa,@rohancariappaDHH,https://www.youtube.com/@rohancariappaDHH,"Desi hip-hop commentary, reviews and comedy",High,
+1,General,Vedant Rusty (written 'vedantrasty'),Vedant Rusty,@vedantrusty,https://www.youtube.com/vedantrusty,"Commentary and explainer videos on India, media and culture",High,Podcast: @storieswithrusty
+1,General,Warikoo,warikoo (Ankur Warikoo),@warikoo,https://www.youtube.com/@warikoo,"Personal finance, careers, productivity",High,
+1,General,Praks Bikers Guide,Prak's Bikers Guide,@PraksBikersGuide,https://www.youtube.com/@PraksBikersGuide,Motorcycle riding tips and bike guides in Hindi,High,
+1,General,Blacky Speakz,BlackySpeakz,,https://www.youtube.com/c/BlackySpeakz,Hip-hop culture and rap industry commentary,High,
+1,General,Aleena Rais Live,Aleena Rais Live,@AleenaRaisLive,https://www.youtube.com/@AleenaRaisLive,Live English speaking and vocabulary lessons,High,
+1,General,Sidemen,Sidemen,@Sidemen,https://www.youtube.com/@Sidemen,"UK group; challenges, Sidemen Sundays",High,
+1,Sports,KP the switch,The Switch (Kevin Pietersen),@kptheswitch,https://www.youtube.com/@kptheswitch,Cricket challenges and games with pro cricketers,High,
+1,Sports,Jatin Sapru,Jatin Sapru,@JatinSapruOfficial,https://www.youtube.com/@JatinSapruOfficial,"Cricket analysis, IPL and Team India talk",High,
+2,Rap/Music,Sammohit_mein,SAMMOHIT,@Sammohit_mein,https://www.youtube.com/@Sammohit_mein,"Indian rapper; tracks with J Trix, MC Altaf, Subspace",High,
+2,Rap/Music,Bvtman,Bvtman,,https://www.youtube.com/channel/UC1v6YIALlDEblgu08aGvJfA,Producer and rapper; beat tapes and Drake-style type beats,High,
+2,Rap/Music,Karma_thelekhak,KARMA,@karma_thelekhak,https://www.youtube.com/@karma_thelekhak,Dehradun rapper (Young Galeech); official music videos,High,
+2,Rap/Music,Naam Sujal,Naam Sujal,@NaamSujal,https://www.youtube.com/@NaamSujal,"Indian rapper; music videos (Blueprint, PYAAR?)",High,
+2,Rap/Music,YungiVerse,Yungsta,@YungiVerse,https://www.youtube.com/@YungiVerse,Hindi rapper Yungsta; music videos and collabs,High,"Channel name is Yungsta, handle matches what you wrote"
+2,Rap/Music,rebleofficial,Reble,@rebleofficial,https://www.youtube.com/@rebleofficial,Shillong (Meghalaya) rapper; Dhurandhar soundtrack,High,
+2,Rap/Music,mgk,mgk (Machine Gun Kelly),,https://www.youtube.com/channel/UCUs8sGiP4avNaYNVO22INhQ,US rapper and rock artist; official videos,High,VEVO channel: @MGKVEVO
+2,Rap/Music,Naezy70,Naezy,@Naezy70,https://www.youtube.com/@Naezy70,Mumbai gully rapper; music and vlogs,High,
+2,Rap/Music,SeedheMaut,Seedhe Maut,@SeedheMaut,https://www.youtube.com/@SeedheMaut,Delhi rap duo (Encore ABJ and Calm),High,
+2,Rap/Music,KRSNAOfficial,KR$NA,@KRSNAOfficial,https://www.youtube.com/@KRSNAOfficial,Delhi rapper; official music videos,High,
+2,Rap/Music,DENZELCURRYPH,Denzel Curry,@DENZELCURRYPH,https://www.youtube.com/@DENZELCURRYPH,US rapper from Miami; official videos,High,
+2,Rap/Music,Hardboneboy,Hardbone,,https://www.youtube.com/c/hardbone,Hindi rapper (MTV Hustle); tracks with Yungsta and Prathamesh,High,
+2,Rap/Music,SIYAAHI MUSIC,Siyaahi,,,"Indian rapper (tracks with Karma, Raga); official channel link not confirmed",Check with Arpan,Ask Arpan for the channel link or exact handle
+2,Rap/Music,hopsin (one letter crossed out before it),Hopsin,@hopsin,https://www.youtube.com/@hopsin,US rapper; official videos,High,Lyrics fan channel @lyricalhopsin is not his
+2,Rap/Music,ikka_artist,Ikka,@ikka_artist,https://www.youtube.com/@ikka_artist,Delhi rapper; official music videos,High,
+2,Rap/Music,LilDickyRap,Lil Dicky,@LilDickyRap,https://www.youtube.com/@LilDickyRap,US comedy rapper; videos and Dave,High,
+2,Rap/Music,ArpanHipHop,Not found,,,No channel by this name turned up,Check with Arpan,Ask Arpan whether this is his own channel or another name
+2,Rap/Music,iamdoechiiTV,Doechii,@IamdoechiiTV,https://www.youtube.com/@IamdoechiiTV,"US rapper; official videos, live performances",High,
+2,Rap/Music,PrabhDeep Music,Prabh Deep,,https://www.youtube.com/channel/UC2YyibL61HZl68aflFknUTA,Delhi rapper (Class-Sikh); official videos,High,
+2,Rap/Music,therebelferen (reads as 'therebelseven'),Rebel 7,@therebelseven,https://www.youtube.com/@therebelseven,"Indian rapper; Ustra Freestyle, collabs with MojoJojo",Medium,Best match for the handwriting
+2,Rap/Music,yogiemusic19,Not found,,,No channel by this name turned up (closest: Yogii Music @YoggiiMusic),Check with Arpan,Ask Arpan for the exact name
+2,Rap/Music,thisisgini,gini,@thisisgini,https://www.youtube.com/@thisisgini,"Mumbai singer-songwriter (Sukoon, Aasaan)",High,
+2,Rap/Music,Shambu-45,Not found,,,No rapper channel by this name turned up,Check with Arpan,Ask Arpan for the exact name
+2,General,Abhi and Niyu,Abhi and Niyu,@AbhiandNiyu,https://www.youtube.com/@AbhiandNiyu,"Explainers on India, history, current affairs",High,
+2,General,Shreya Pattar,Shreya Pattar,@ShreyaPattar,https://www.youtube.com/@ShreyaPattar,"Storytelling, writing and freelance content creation",High,
+2,Spirituality/Psychology,Sidwarrier (a crossed-out 'Dr' before it),Dr Sid Warrier,@Sidwarrier,https://www.youtube.com/@Sidwarrier,"Neurologist explaining the brain, stress, anxiety, habits",High,

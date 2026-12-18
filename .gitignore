@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+.data
+.taste-skill
+*.tsbuildinfo
+next-env.d.ts
